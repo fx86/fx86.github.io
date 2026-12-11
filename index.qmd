@@ -4,13 +4,15 @@ subtitle: ""
 listing:
   contents: posts
   sort: "date desc"
-  type: default
+  type: grid
+  grid-columns: 2
+  grid-item-border: false
   categories: true
   sort-ui: false
   filter-ui: false
   max-items: 5
   feed: true
-  image-height: 170px
+  image-height: 220px
   fields: [date, reading-time, title, description, image]
 
 page-layout: article

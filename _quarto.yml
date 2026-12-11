@@ -26,16 +26,17 @@ website:
         - text: "Programming"
           href: "archive.qmd#category=Programming"
   navbar:
-    background: light
-    left:
+    background: dark
+    title: "visualist"
+    logo: assets/logo.svg
+    right:
+      - text: "Portfolio"
+        href: https://portfolio.visualist.in/
       - text: "Blog"
         href: archive.qmd
-      # - text: "Portfolio"
-      #   href: portfolio.qmd
       - text: "About"
         href: about.qmd
-    right:
-      - icon: github
+      - text: "GitHub"
         href: https://github.com/fx86
       - icon: twitter
         href: https://twitter.com/fx86
