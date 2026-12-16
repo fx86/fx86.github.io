@@ -1,6 +1,6 @@
 [
   {
-    "listing": "/archive.html",
+    "listing": "/index.html",
     "items": [
       "/posts/opentev-plays-dino/index.html",
       "/posts/a-checklist-for-debugging-cronjobs/index.html",
@@ -10,7 +10,7 @@
     ]
   },
   {
-    "listing": "/index.html",
+    "listing": "/archive.html",
     "items": [
       "/posts/opentev-plays-dino/index.html",
       "/posts/a-checklist-for-debugging-cronjobs/index.html",
